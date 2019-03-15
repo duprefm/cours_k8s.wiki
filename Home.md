@@ -42,3 +42,13 @@
 > $ kubectl port-forward POD_NAME HOST_PORT:CONTAINER_PORT
 
 > $ kubectl port-forward www 8080:80
+
+# Services
+## Différents types
+* ClusterIP (défault) : exposition a l'intérieur du cluster
+  * via SERVICE_NAME
+  * via SERVICE_NAME.NAMESPACE (si pod sur un autre namaspace)
+* NodePort : exposition vers l'extérieur
+* LoadBalancer : intégration avec un Cloud Provider
+  * AWS, GCE, Azure,...
+* ExternalName : défini un alias vers un service extérieur au cluster
