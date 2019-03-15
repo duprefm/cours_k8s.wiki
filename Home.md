@@ -35,3 +35,10 @@
 > $ kubectl describe pod www
 * Suppression d'un pod
 > $ kubectl delete pod www
+
+# Forward de port
+* commande utilisée pour le développement et debugging
+* permet de publier le port d'un pod sur la machine hôte
+> $ kubectl port-forward POD_NAME HOST_PORT:CONTAINER_PORT
+
+> $ kubectl port-forward www 8080:80
