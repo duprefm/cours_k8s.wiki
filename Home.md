@@ -18,5 +18,6 @@
 > $ kubectl create -f nginx-pod.yaml
 * Liste des pods présents
 > $ kubectl get pods
-`NAME    READY   STATUS    RESTARTS   AGE`
-`nginx   1/1     Running   0          42s`
+> NAME    READY   STATUS    RESTARTS   AGE
+
+> nginx   1/1     Running   0          42s
