@@ -18,6 +18,16 @@
 > $ kubectl create -f nginx-pod.yaml
 * Liste des pods présents
 > $ kubectl get pods
-> NAME    READY   STATUS    RESTARTS   AGE
 
-> nginx   1/1     Running   0          42s
+`NAME    READY   STATUS    RESTARTS   AGE`
+
+`www   1/1     Running   0          42s`
+
+* Lancement d'une commande dans un pod
+> $ kubectl exec www -- nginx -v
+
+`nginx version: nginx/1.15.9`
+* Shell interactif dans un pod
+> $ kubectl exec -t -i www -- /bin/bash
+
+`root@www:/#`
