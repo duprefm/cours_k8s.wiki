@@ -52,3 +52,10 @@
 * LoadBalancer : intégration avec un Cloud Provider
   * AWS, GCE, Azure,...
 * ExternalName : défini un alias vers un service extérieur au cluster
+## Cycle de vie
+* Lancement d'un service
+> $ kubectl create -f SERVICE_SPECIFICATION.yaml
+* Description d'un service
+> $ kubectl describe svc SERVICE_NAME
+* Suppression d'un service
+> $ kubectl delete scv SERVICE_NAME
