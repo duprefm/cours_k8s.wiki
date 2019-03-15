@@ -31,3 +31,7 @@
 > $ kubectl exec -t -i www -- /bin/bash
 
 `root@www:/#`
+* Détails du pod
+> $ kubectl describe pod www
+* Suppression d'un pod
+> $ kubectl delete pod www
