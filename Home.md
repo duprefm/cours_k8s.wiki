@@ -59,3 +59,9 @@
 > $ kubectl describe svc SERVICE_NAME
 * Suppression d'un service
 > $ kubectl delete scv SERVICE_NAME
+# Service NodePort.
+## Exemple.
+* Exposer a l'extérieur d'un cluster le retour d'un container qui affiche le nom d'une ville.
+> kubectl create -f .\api.yaml
+
+> kubectl create -f .\city-nodeport.yaml
