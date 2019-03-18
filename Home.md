@@ -65,3 +65,5 @@
 > kubectl create -f .\api.yaml
 
 > kubectl create -f .\city-nodeport.yaml
+
+# Deployment
