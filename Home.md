@@ -67,3 +67,14 @@
 > kubectl create -f .\city-nodeport.yaml
 
 # Deployment
+## Lancement du Deployment
+> $ kubectl create -f vote-deployment.yaml
+
+## Liste des Deployments
+> $ kubectl get deploy
+
+## Liste des ReplicasSets
+> $ kubectl get rs
+
+## Liste des Pods
+> $ kubectl get pod
