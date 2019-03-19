@@ -81,3 +81,17 @@
 
 * Lancement d'un deployment avec kubectl run.
 > $ kubectl run vote-dep --image=instavote/vote --replicas=2
+
+# Stratégies de mise a jour d'un Deployment.
+* recreate
+  * supprime l'ancienne version et créé la nouvelle.
+* rolling update
+  * release graduelle de la nouvelle verion
+* blue/green
+  * ancienne et nouvelle version deployées ensembles.
+  * mise a jour du trafic via le service exposant l'application.
+* canary
+  * nouvelle version pour un sous-ensemble d'utilisateurs
+* a/b testing
+  * nouvelle version pour un sous-ensemble définis d'utilisateurs (basés sur headers HTTP, cookie,...)
+  * ex:test d'une nouvelle fonctionalité.
