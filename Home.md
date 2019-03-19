@@ -95,3 +95,21 @@
 * a/b testing
   * nouvelle version pour un sous-ensemble définis d'utilisateurs (basés sur headers HTTP, cookie,...)
   * ex:test d'une nouvelle fonctionalité.
+
+## Mise a jour d'un depolyment : rolling update.
+* Création d'un deployment a partir d'un fichier de spécifications.
+> $ kubectl create -f vote-deployment.yaml --record=true
+
+* 1ére mise a jour de l'image du container vote défini dans la spécification.
+> $ kubectl set image deployment/vote-deploy vote=instavote/vote:indent
+
+* 2nde mise a jour de l'image
+> $ kubectl set image deployment/vote-deploy vote=instavote/vote:movies
+
+* Liste des ReplicaSets pour ce deployment
+> $ kubectl get rs
+
+## Mise a jour d'un depolyment : historique.
+> $ kubectl rollout history deploy/vote-deploy
+
+> $ kubectl describe deploy/vote-deploy
