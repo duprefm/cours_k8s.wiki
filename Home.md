@@ -113,3 +113,8 @@
 > $ kubectl rollout history deploy/vote-deploy
 
 > $ kubectl describe deploy/vote-deploy
+
+## Mise a jour d'un depolyment : rollback.
+> $ kubectl rollout undo deployment/vote-deploy
+
+> $ kubectl rollout undo deployment/vote-deploy --to-revision=1
