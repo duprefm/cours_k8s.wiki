@@ -78,3 +78,6 @@
 
 ## Liste des Pods
 > $ kubectl get pod
+
+* Lancement d'un deployment avec kubectl run.
+> $ kubectl run vote-dep --image=instavote/vote --replicas=2
