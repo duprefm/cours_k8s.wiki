@@ -137,3 +137,13 @@
 
 * Liste des secrets presents
 > $ kubectl get secrets
+
+## Obtention des valeurs des secrets.
+* Inspection du contenu de l'objet.
+> $ kubectl describe secrets/service-creds
+
+* Détails de la spécification de l'objet.
+> $ kubectl get secrets/service-creds -o yaml
+
+Les valeurs du marqueur data sont encodé en base64, pour décoder:
+> $ echo "val" | base64 -D
