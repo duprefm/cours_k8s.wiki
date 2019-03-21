@@ -80,7 +80,7 @@
 > $ kubectl get pod
 
 * Lancement d'un deployment avec kubectl run.
-> $ kubectl run vote-dep --image=instavote/vote --replicas=2
+> $ kubectl run vote-dep --image instavote/vote --replicas 2
 
 # Stratégies de mise a jour d'un Deployment.
 * recreate
