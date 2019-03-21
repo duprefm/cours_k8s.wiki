@@ -130,7 +130,7 @@
 > $ echo -n "45fe3efa" > ./password.txt
 
 * Création de l'objet Secret avec kubectl.
-> $ kubectl create secret generic service-creds --from-file=./username.txt --from-file./password.txt
+> $ kubectl create secret generic service-creds --from-file=./username.txt --from-file=./password.txt
 
 * Création depuis des valeurs littérales
 > $ kubectl create secret generic service-creds2 --from-literal=username=admin --from-literal=password=45fe3efa
