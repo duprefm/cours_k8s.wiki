@@ -118,3 +118,6 @@
 > $ kubectl rollout undo deployment/vote-deploy
 
 > $ kubectl rollout undo deployment/vote-deploy --to-revision=1
+
+## Exemple Voting app.
+[https://github.com/dockersamples/example-voting-app](Docker voting app)
