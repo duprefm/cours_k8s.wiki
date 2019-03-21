@@ -126,6 +126,7 @@
 ## Création de secret de type generic.
 * Création de fichiers contenant les credentials de connexion a un service tiers
 > $ echo -n "admin" > ./username.txt
+
 > $ echo -n "45fe3efa" > ./password.txt
 
 * Création de l'objet Secret avec kubectl.
