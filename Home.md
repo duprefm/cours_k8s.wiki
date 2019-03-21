@@ -121,3 +121,18 @@
 
 ## Exemple Voting app.
 [https://github.com/dockersamples/example-voting-app](Docker voting app)
+
+# Secrets.
+## Création de secret de type generic.
+* Création de fichiers contenant les credentials de connexion a un service tiers
+> $ echo -n "admin" > ./username.txt
+> $ echo -n "45fe3efa" > ./password.txt
+
+* Création de l'objet Secret avec kubectl.
+> $ kubectl create secret generic service-creds --from-file=./username.txt --from-file./password.txt
+
+* Création depuis des valeurs littérales
+> $ kubectl create secret generic service-creds2 --from-literal=username=admin --from-literal=password=45fe3efa
+
+* Liste des secrets presents
+> $ kubectl get secrets
