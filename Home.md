@@ -147,3 +147,16 @@
 
 Les valeurs du marqueur data sont encodé en base64, pour décoder:
 > $ echo "val" | base64 -D
+# Configmap
+Permet de gérer la configuration d'une application.
+## Méthodes de création.
+* A partir du'un fichier.
+> $ kubectl create configmap <CONFIGMAP_NAME> --from-file=<CONFIGMAP_FILE>
+
+* Voir une configmap.
+> $ kubectl get cm <CONFIGMAP_NAME> -o yaml
+
+# Namespaces.
+## Gestion.
+* Création d'un deployment dans un namespace.
+> $ kubectl run <DEP_NAME> --namespace <NAMESPACE_NAME> --replicas <NB> --image <IMAGE_NAME>
