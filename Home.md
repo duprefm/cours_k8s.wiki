@@ -160,3 +160,12 @@ Permet de gérer la configuration d'une application.
 ## Gestion.
 * Création d'un deployment dans un namespace.
 > $ kubectl run <DEP_NAME> --namespace <NAMESPACE_NAME> --replicas <NB> --image <IMAGE_NAME>
+
+# Persistent Volumes.
+## Gestion.
+* Création.
+> kubectl create -f .\pv.yaml
+* Liste des pv crés
+> kubectl get pv
+* Liste des pods utilisant un pv.
+> kubectl get pvc
